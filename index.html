@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>System 2.0</title>
+    </head>
+    <body>
+        <h1>Daily Growth Log</h1>
+        <p><strong>Today's Date:</strong><span id="Current date"></span> <strong>Today's Time:</strong><span id="current time"></span></p>
+        
+        <p>Focus:semester prep and skill Acquisition</p>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Activity</th>
+                    <th>Target</th>
+                    <th>Actual Output</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Morning study(IoT/CS)</td><td>90 Minutes</td>
+                    <td>Type here...</td>
+                    <td>[ ] Done</td>
+                </tr>
+                <tr>
+                    <td>Exercise</td>
+                    <td>20 pushups 20 sit ups</td>
+                    <td>Type here...</td>
+                    <td>[ ] Done</td>
+                </tr>
+                
+                
+
+            </tbody>
+            
+        </table>
+        
+                    <table border="1">
+                    <thead>
+                        <tr>
+                            <th>The done work</th>
+                            <th>The undone work</th>
+                            <th>your schedule</th>
+                        </tr>
+
+                    </thead>
+                
+                <tbody>
+                    <tr>
+                        <td>successfull</td>
+                        <td>unsuccessfull</td>
+                        <td>of course</td>
+                    </tr>
+                </tbody>
+            
+                </table>
+                <script>
+                    const d=new Date();
+                    const dateString=d.toLocaleDateString('en-US',{
+                        weekday:'long',
+                        year:'numeric',
+                        month:'long',
+                        day:'numeric',
+                    });
+                    document.getElementById("Current date").innerHTML=dateString;
+                    
+                </script>
+                <script>
+                    const t=new Date();
+                    const timestring=t.toLocaleTimeString('en-US',{
+                        Hour:'2-digit',
+                        Minute:'2-digit',
+                        Second:'2-digit'
+
+                    });
+                    document.getElementById("current time").innerHTML=timestring;
+                </script>
+                </body>
+                
+    
+    </html>
